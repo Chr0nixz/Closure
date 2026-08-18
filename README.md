@@ -1,3 +1,5 @@
+
+
 <div align="center">
 <img alt="Closure" src="./resources/img/Closure.png" width="256" height="256">
 </div>
@@ -17,7 +19,6 @@
 - 查看游戏数据
 - 托管配置
 - 不实时截图
-- 托管配置
 
 ### TODO（可能不会DO）：
 - 资源自动更新
